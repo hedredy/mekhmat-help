@@ -1,50 +1,348 @@
 [
   {
-    "id": "matan",
-    "type": "Коллоквиум",
+    "id": "diskretka-kr-2",
+    "subject": "diskretka",
+    "type": "Контрольная",
+    "date": "2026-12-08T10:00:00",
+    "scheduleTitle": "контрольная по дискретке",
+    "active": true,
+    "theme": "amber",
+    "title": "Дискретная математика",
+    "details": [
+      {
+        "label": "Дата",
+        "value": "8 Декабря"
+      },
+      {
+        "label": "Доборы",
+        "value": "15.12 и 22.12",
+        "class": "text-amber-300"
+      },
+      {
+        "label": "Формат",
+        "value": "Контрольная работа",
+        "borderNone": true
+      }
+    ],
+    "rules": "<strong class='text-white block mb-1'>Темы:</strong> Предикаты и кванторы; отображения и отношения; образы и прообразы; бинарные отношения.",
+    "files": []
+  },
+  {
+    "id": "proga-kr-3",
+    "subject": "proga",
+    "type": "Контрольная",
+    "date": "2026-12-09T10:00:00",
+    "scheduleTitle": "контрольная по проге (предварительно)",
+    "active": true,
+    "theme": "emerald",
+    "title": "Программирование (Python)",
+    "details": [
+      {
+        "label": "Дата",
+        "value": "9 Декабря (предварительно)"
+      },
+      {
+        "label": "Тема",
+        "value": "Циклы",
+        "class": "text-emerald-400"
+      },
+      {
+        "label": "Заданий",
+        "value": "6 (3 теория + 3 практика)"
+      },
+      {
+        "label": "Суммы",
+        "value": "Бесконечная и конечная (рек. соотн.)",
+        "borderNone": true
+      }
+    ],
+    "rules": "<strong class='text-white block mb-1'>Структура и алгоритмы:</strong> 1) определение; 2) алгоритмы + реализация; 3) определение + программа; 4) последовательность чисел; 5) бесконечная сумма (+ рек. соотношение полностью); 6) конечная сумма (+ рек. соотношение части слагаемого).<br><span class='text-gray-400 block mt-1.5'>В разборе: трассировка, else в циклах, break/continue, флаг, Евклид (НОД/НОК), формула Герона, машинный эпсилон, факторизация, простота числа.</span>",
+    "files": [
+      {
+        "name": "Подготовка к КР-3 (.ipynb)",
+        "href": "https://drive.google.com/uc?export=download&id=14WVp98Nlmbzz_YKsuX0vMD-gaswqzmTj",
+        "directDownload": true,
+        "recommended": true
+      }
+    ]
+  },
+  {
+    "id": "matan-retakes",
+    "subject": "matan",
+    "type": "Пересдача",
+    "date": "2026-12-12T10:00:00",
+    "scheduleTitle": "пересдача 1-й и 2-й контрольных по матану (предварительно)",
+    "active": true,
+    "theme": "purple",
+    "title": "Матанализ - Пересдачи КР-1 и КР-2",
+    "details": [
+      {
+        "label": "Дата",
+        "value": "12 Декабря (предварительно)",
+        "sub": "Пересдачу КР-1 с 05.12 перенесли на неделю"
+      },
+      {
+        "label": "Формат",
+        "value": "Сразу две пересдачи"
+      },
+      {
+        "label": "Потолок баллов",
+        "value": "Максимум 75%",
+        "class": "text-amber-400",
+        "borderNone": true
+      }
+    ],
+    "rules": "<strong class='text-white block mb-1'>Материалы:</strong> Демо-варианты КР-1 и КР-2, а также сборник всех реальных вариантов с первой контрольной.",
+    "files": [
+      {
+        "name": "Демо КР-1 и КР-2",
+        "href": "https://drive.google.com/file/d/1rL28FoMPhegyE37RsDj6NsgmR3LChBP6/view?usp=drivesdk",
+        "recommended": true
+      },
+      {
+        "name": "Все варианты КР-1",
+        "href": "https://drive.google.com/file/d/1c2pdOVwm7mg4C83xUW22KREfY5Bv_0El/view?usp=drivesdk"
+      }
+    ]
+  },
+  {
+    "id": "matan-kr-3",
+    "subject": "matan",
+    "type": "Контрольная",
+    "date": "2026-12-14T10:00:00",
+    "scheduleTitle": "третья контрольная по матану",
+    "active": true,
+    "theme": "purple",
+    "title": "Матанализ - КР-3",
+    "details": [
+      {
+        "label": "Дата",
+        "value": "14 Декабря"
+      },
+      {
+        "label": "Статус",
+        "value": "Инфа уточняется",
+        "class": "text-purple-300",
+        "borderNone": true
+      }
+    ],
+    "rules": "<strong class='text-white block mb-1'>Примечание:</strong> Точной информации по количеству заданий и демо-варианту пока нет. Файлы появятся здесь по мере поступления.",
+    "files": []
+  },
+  {
+    "id": "diskretka-dobor-1",
+    "subject": "diskretka",
+    "date": "2026-12-15T10:00:00",
+    "scheduleTitle": "добор по дискретке",
+    "scheduleOnly": true,
+    "theme": "amber",
+    "active": true
+  },
+  {
+    "id": "diskretka-dobor-2",
+    "subject": "diskretka",
+    "date": "2026-12-22T10:00:00",
+    "scheduleTitle": "добор по дискретке",
+    "scheduleOnly": true,
+    "theme": "amber",
+    "active": true
+  },
+  {
+    "id": "matan-kollok-2",
+    "subject": "matan",
+    "type": "Коллоквиум 2",
+    "date": "2026-12-22T08:50:00",
+    "scheduleTitle": "второй коллоквиум по матану",
+    "active": true,
+    "theme": "purple",
+    "title": "Математический анализ",
+    "details": [
+      {
+        "label": "Дата",
+        "value": "22 Декабря",
+        "sub": "Время по группам уточняется"
+      },
+      {
+        "label": "С собой",
+        "value": "Паспорт / студак / права"
+      },
+      {
+        "label": "Формат",
+        "value": "4 вопроса (без доказательств)"
+      },
+      {
+        "label": "Программа",
+        "value": "8 тем (30 вопросов)",
+        "class": "text-purple-300",
+        "borderNone": true
+      }
+    ],
+    "rules": "<strong class='text-white block mb-1'>Правила (предварительно):</strong> Опоздание = осечка для всей группы. Выходить нельзя. За телефон - удаление. Полные формулировки и преамбулы обязательны. При сомнениях могут спросить по всей программе.<br><span class='text-gray-400 block mt-1.5'>Разделы: дифференцируемость, производная, параметрические функции, теоремы Ролля/Лагранжа/Коши, формула Тейлора, монотонность, экстремумы, выпуклость и перегибы, асимптоты.</span>",
+    "files": [
+      {
+        "name": "Темы коллоквиума 2",
+        "href": "https://drive.google.com/file/d/1UdaD9pdEXgAopIgHGzUGJqRT664EtKQy/view?usp=drivesdk",
+        "recommended": true
+      }
+    ]
+  },
+  {
+    "id": "algem-kollok-2",
+    "subject": "algem",
+    "type": "Коллоквиум 2",
+    "date": null,
+    "dateLabel": "Дата уточняется",
+    "scheduleTitle": "контрольная и коллоквиум по алгему",
+    "active": true,
+    "theme": "cyan",
+    "title": "Алгебра и Геометрия",
+    "details": [
+      {
+        "label": "Дата",
+        "value": "Уточняется",
+        "sub": "Как и дата контрольной"
+      },
+      {
+        "label": "Формат",
+        "value": "Письменно-устный (1 пара)",
+        "class": "text-cyan-300"
+      },
+      {
+        "label": "Структура",
+        "value": "5 вопросов (2 с док-вом)"
+      },
+      {
+        "label": "Максимум",
+        "value": "20 баллов",
+        "class": "text-emerald-400",
+        "borderNone": true
+      }
+    ],
+    "rules": "<strong class='text-white block mb-1'>Программа (2 раздела, 24 вопроса):</strong> IV. Комплексные числа (7 вопросов: формы, модуль, сопряжение, Эйлер, Муавр, корни). V. Многочлены (17 вопросов: степень, деление с остатком, НОД/Евклид, Безу, кратность, разложение над C и R, Виет, Горнер, рац. корни).",
+    "files": [
+      {
+        "name": "Темы коллоквиума 2",
+        "href": "https://drive.google.com/file/d/1POU4bgs9GoiMRkj2Fl0kLkb4mfDbwIgZ/view?usp=drivesdk",
+        "recommended": true
+      }
+    ]
+  },
+  {
+    "id": "matan-kollok-1",
+    "subject": "matan",
+    "type": "Коллоквиум 1",
     "date": "2026-11-10T08:50:00",
     "active": true,
     "theme": "purple",
     "title": "Математический анализ",
     "tgLink": "https://t.me/c/4359191970/32",
     "details": [
-      { "label": "Дата", "value": "10 Ноября", "sub": "ММ-1: 8:50 | ММ-2: 9:50 | ММ-3: 10:40" },
-      { "label": "Формат", "value": "4 вопроса (30 мин)" },
-      { "label": "Структура", "value": "Без доказательств" },
-      { "label": "Для зачета", "value": "10 баллов (11 БРС)", "class": "text-emerald-400", "borderNone": true }
+      {
+        "label": "Дата",
+        "value": "10 Ноября",
+        "sub": "ММ-1: 8:50 | ММ-2: 9:50 | ММ-3: 10:40"
+      },
+      {
+        "label": "Формат",
+        "value": "4 вопроса (30 мин)"
+      },
+      {
+        "label": "Структура",
+        "value": "Без доказательств"
+      },
+      {
+        "label": "Для зачета",
+        "value": "10 баллов (11 БРС)",
+        "class": "text-emerald-400",
+        "borderNone": true
+      }
     ],
-    "rules": "<strong class='text-white block mb-1'>Строгие правила:</strong> Опоздание = осечка. Выходить нельзя. За телефон — удаление.",
+    "rules": "<strong class='text-white block mb-1'>Строгие правила:</strong> Опоздание = осечка. Выходить нельзя. За телефон - удаление.",
     "files": [
-      { "name": "Шпора", "href": "materials/matan/matan-shpora.pdf" },
-      { "name": "Шпора +", "href": "materials/matan/matan-shpora-plus.pdf" },
-      { "name": "Конспект", "href": "materials/matan/matan-konspekt.pdf" },
-      { "name": "Письм. конспект", "href": "materials/matan/matan-konspekt-pismennyi.pdf" },
-      { "name": "Методичка", "href": "materials/matan/matan-metodichka.pdf", "recommended": true },
-      { "name": "Темы", "href": "materials/matan/matan-temy.pdf" }
+      {
+        "name": "Шпора",
+        "href": "materials/matan/matan-shpora.pdf"
+      },
+      {
+        "name": "Шпора +",
+        "href": "materials/matan/matan-shpora-plus.pdf"
+      },
+      {
+        "name": "Конспект",
+        "href": "materials/matan/matan-konspekt.pdf"
+      },
+      {
+        "name": "Письм. конспект",
+        "href": "materials/matan/matan-konspekt-pismennyi.pdf"
+      },
+      {
+        "name": "Методичка",
+        "href": "materials/matan/matan-metodichka.pdf",
+        "recommended": true
+      },
+      {
+        "name": "Темы",
+        "href": "materials/matan/matan-temy.pdf"
+      }
     ]
   },
   {
-    "id": "algem",
-    "type": "Коллоквиум",
+    "id": "algem-kollok-1",
+    "subject": "algem",
+    "type": "Коллоквиум 1",
     "date": "2026-11-13T10:00:00",
     "active": true,
     "theme": "cyan",
     "title": "Алгебра и Геометрия",
     "tgLink": "https://t.me/c/4359191970/39",
     "details": [
-      { "label": "Дата", "value": "13 Ноября (Пятница)" },
-      { "label": "Формат", "value": "Письменно-устный", "class": "text-cyan-300" },
-      { "label": "Структура", "value": "5 вопросов (2 с док-вом)" },
-      { "label": "Максимум", "value": "20 баллов", "class": "text-emerald-400", "borderNone": true }
+      {
+        "label": "Дата",
+        "value": "13 Ноября (Пятница)"
+      },
+      {
+        "label": "Формат",
+        "value": "Письменно-устный",
+        "class": "text-cyan-300"
+      },
+      {
+        "label": "Структура",
+        "value": "5 вопросов (2 с док-вом)"
+      },
+      {
+        "label": "Максимум",
+        "value": "20 баллов",
+        "class": "text-emerald-400",
+        "borderNone": true
+      }
     ],
-    "rules": "<strong class='text-white block mb-1'>Аудитории:</strong> Часть 1 (ММ-1 + 12 чел. ММ-2) — ауд. 311. Вторая часть — уточняется.",
+    "rules": "<strong class='text-white block mb-1'>Аудитории:</strong> Часть 1 (ММ-1 + 12 чел. ММ-2) - ауд. 311. Вторая часть - уточняется.",
     "files": [
-      { "name": "Шпора", "href": "materials/algem/algem-shpora.pdf" },
-      { "name": "Шпора +", "href": "materials/algem/algem-shpora-plus.pdf", "recommended": true },
-      { "name": "Конспект", "href": "materials/algem/algem-konspekt.pdf" },
-      { "name": "Письм. конспект", "href": "materials/algem/algem-konspekt-pismennyi.pdf" },
-      { "name": "Методичка", "href": "materials/algem/algem-metodichka.pdf" },
-      { "name": "Темы", "href": "materials/algem/algem-temy.pdf" }
+      {
+        "name": "Шпора",
+        "href": "materials/algem/algem-shpora.pdf"
+      },
+      {
+        "name": "Шпора +",
+        "href": "materials/algem/algem-shpora-plus.pdf",
+        "recommended": true
+      },
+      {
+        "name": "Конспект",
+        "href": "materials/algem/algem-konspekt.pdf"
+      },
+      {
+        "name": "Письм. конспект",
+        "href": "materials/algem/algem-konspekt-pismennyi.pdf"
+      },
+      {
+        "name": "Методичка",
+        "href": "materials/algem/algem-metodichka.pdf"
+      },
+      {
+        "name": "Темы",
+        "href": "materials/algem/algem-temy.pdf"
+      }
     ]
   }
 ]
